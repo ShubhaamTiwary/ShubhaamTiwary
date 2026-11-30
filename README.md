@@ -111,7 +111,7 @@ Before Navi, I spent two years as an **SDE 1 at Newton School**, where I worked 
 ### 📈 GitHub Stats
 
 <div align="center">
-  <img height="180px" src="https://github-readme-stats-sigma-five.vercel.app/api?username=ShubhaamTiwary&show_icons=true&theme=gotham" alt="ShubhaamTiwary's GitHub Stats" />
-  <img height="180px" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=ShubhaamTiwary&layout=compact&show_icons=true&theme=gotham&hide=jupyter%20notebook" alt="Top Languages" />
+  <img height="180px" src="https://github-readme-stats.vercel.app/api?username=ShubhaamTiwary&show_icons=true&theme=gotham" alt="ShubhaamTiwary's GitHub Stats" />
+  <img height="180px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShubhaamTiwary&layout=compact&show_icons=true&theme=gotham&hide=jupyter%20notebook" alt="Top Languages" />
   <img height="180px" src="https://streak-stats.demolab.com?user=ShubhaamTiwary&theme=gotham&hide_border=false&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
 </div>
